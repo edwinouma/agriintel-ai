@@ -59,7 +59,7 @@ RAW_DIR = DATA_DIR / "raw"
 PROCESSED_DIR = DATA_DIR / "processed"
 FEATURE_DIR = DATA_DIR / "features"
 
-BOUNDARY_DIR = RAW_DIR / "boundaries"
+BOUNDARY_DIR = PROCESSED_DIR / "boundaries"
 
 
 # ============================================================
@@ -79,7 +79,7 @@ DEFAULT_UNIT_LABEL_PLURAL = "Units"
 # ============================================================
 
 BOUNDARY_PATHS: dict[str, Path] = {
-    "kenya": BOUNDARY_DIR / "ken_adm1_raw.geojson",
+    "kenya": BOUNDARY_DIR / "ken_adm1.gpkg",
 }
 
 
